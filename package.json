@@ -1,0 +1,15 @@
+{
+  "name": "animation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animação 3D low poly (decolagem de um jato) renderizada em MP4 com Playwright + ffmpeg",
+  "scripts": {
+    "render": "node render.mjs",
+    "quadros": "node render.mjs --quadros",
+    "ver": "node render.mjs --ver"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
